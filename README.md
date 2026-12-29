@@ -18,6 +18,8 @@ After that, `sudo apt upgrade` brings new versions.
 
 `sudo apt install coreshape`, then for Claude Code: `claude mcp add coreshape -- coreshape-mcp --root /path/to/a/work/folder`
 
+The app is under the AGPL-3.0, the kernel under MIT or Apache-2.0.
+
 **This is an early version.** Known fault: hollowing a closed part made of overlapping boxes can leave a thin sheet of wall
 standing inside without saying so. Look at such a part in the section view.
 

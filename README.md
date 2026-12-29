@@ -2,14 +2,14 @@
 
 For Ubuntu 22.04 or later, Debian 12 or later, and others made from them, on 64-bit PCs (amd64).
 
+**[Download schmishape](https://github.com/schmiJo/apt/releases/download/stable/schmishape.deb)**, and open the file, or:
+
 ```sh
-sudo curl -fsSL https://github.com/schmiJo/apt/releases/download/stable/schmishape.gpg -o /usr/share/keyrings/schmishape.gpg
-echo "deb [arch=amd64 signed-by=/usr/share/keyrings/schmishape.gpg] https://github.com/schmiJo/apt/releases/download/stable ./" | sudo tee /etc/apt/sources.list.d/schmishape.list
-sudo apt update
-sudo apt install schmishape
+cd ~/Downloads
+sudo apt install ./schmishape.deb
 ```
 
-After that, `sudo apt upgrade` brings new versions.
+That adds this source to your computer too, so new versions come with your other updates, or with `sudo apt update && sudo apt upgrade`.
 
 | Package | What it is |
 |---|---|
@@ -23,9 +23,15 @@ The app is under the AGPL-3.0, the kernel under MIT or Apache-2.0.
 **This is an early version.** Known fault: hollowing a closed part made of overlapping boxes can leave a thin sheet of wall
 standing inside without saying so. Look at such a part in the section view.
 
-To take it off again:
+`sudo apt remove schmishape` takes the app off again, and the source with it.
+
+## Without the download
+
+Adding the source by hand, which `coreshape` alone needs:
 
 ```sh
-sudo apt remove schmishape coreshape
-sudo rm /etc/apt/sources.list.d/schmishape.list /usr/share/keyrings/schmishape.gpg
+sudo curl -fsSL https://github.com/schmiJo/apt/releases/download/stable/schmishape.gpg -o /usr/share/keyrings/schmishape.gpg
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/schmishape.gpg] https://github.com/schmiJo/apt/releases/download/stable ./" | sudo tee /etc/apt/sources.list.d/schmishape.list
+sudo apt update
+sudo apt install schmishape coreshape
 ```

@@ -20,8 +20,8 @@ That adds this source to your computer too, so new versions come with your other
 
 The app is under the AGPL-3.0, the kernel under MIT or Apache-2.0.
 
-**This is an early version.** Known fault: hollowing a closed part made of overlapping boxes can leave a thin sheet of wall
-standing inside without saying so. Look at such a part in the section view.
+**This is an early version.** Known fault: hollowing a part whose round or slanted bosses or pockets overlap can leave a wall
+standing inside, or one too thin, without saying so. Look at such a part in the section view.
 
 `sudo apt remove schmishape` takes the app off again, and the source with it.
 
